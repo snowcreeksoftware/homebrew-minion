@@ -1,6 +1,6 @@
 # snowcreeksoftware/minion
 
-Homebrew tap for [Minion](https://github.com/shaunsauve/minion). App releases stay on that repo; this tap only holds the cask.
+Homebrew tap for [Minion](https://github.com/shaunsauve/minion). Cask downloads come from [snowcreeksoftware/minion](https://github.com/snowcreeksoftware/minion) releases (copied from shaunsauve on each release). This tap only holds the recipe.
 
 ```
 brew tap snowcreeksoftware/minion
